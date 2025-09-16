@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33110.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Color Changer", "Color Changer.vbproj", "{A1DF0B4C-3221-4362-BAF0-B7988A563441}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1DF0B4C-3221-4362-BAF0-B7988A563441}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1DF0B4C-3221-4362-BAF0-B7988A563441}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1DF0B4C-3221-4362-BAF0-B7988A563441}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1DF0B4C-3221-4362-BAF0-B7988A563441}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {70668905-A55B-4037-A700-69BF034AB642}
+	EndGlobalSection
+EndGlobal
